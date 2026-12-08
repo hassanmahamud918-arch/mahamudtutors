@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mahamud Tutors">
+  <rect width="64" height="64" rx="6" fill="#14213d"/>
+  <path d="M14 50 V14 M14 50 H50" stroke="#5f6f92" stroke-width="2" fill="none"/>
+  <path d="M16 44 C 24 44, 26 20, 34 20 S 44 38, 50 30" stroke="#f4f1ea" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <circle cx="34" cy="20" r="3.6" fill="#7ea3e0"/>
+</svg>

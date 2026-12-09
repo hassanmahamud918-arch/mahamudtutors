@@ -23,7 +23,7 @@ NAV = [
     ("gcse", "gcse.html", "GCSE"),
     ("alevel", "a-level.html", "A level"),
     ("about", "about.html", "About"),
-    ("pricing", "book.html", "Pricing"),
+    ("pricing", "book.html", "Prices"),
     ("contact", "contact.html", "Contact"),
 ]
 

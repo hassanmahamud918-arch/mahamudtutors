@@ -2,7 +2,7 @@
 
 Website for Mahamud's GCSE and A level maths tuition (mathworkedout.co.uk).
 
-Plain HTML, one stylesheet and two small JavaScript files. No framework, no npm packages, nothing to install.
+Plain HTML, one stylesheet and two small JavaScript files. Fonts are self-hosted (Archivo, STIX Two Text and Caveat, all under the SIL Open Font License). No framework, no npm packages, nothing to install.
 
 ## Folders
 
@@ -23,8 +23,8 @@ Styles are in `public/assets/css/styles.css` and behaviour in `public/assets/js/
 
 All of these are switched on in one file: `public/assets/js/config.js`.
 
-- **Prices:** set `prices.gcse` and `prices.alevel` to the hourly price in pounds, for example `35`. Every price on the site updates.
-- **Stripe payments:** in the Stripe dashboard, create a Product for each course priced per one-hour lesson, then create a **Payment Link** for each with "Let customers adjust quantity" turned on. Paste the two `https://buy.stripe.com/...` links into `paymentLinks`. Payment Links are public URLs, so no secret keys go into the website. Until both a price and a link are set, the Pay button stays switched off and says so.
+- **Prices:** `prices.gcse` and `prices.alevel` are the hourly price in pounds (currently 20 for both). Every price on the site updates from these.
+- **Stripe payments:** `paymentLinks` holds the two Stripe Payment Links (GCSE and A level). Both links should have "Let customers adjust quantity" turned on so people can buy several lessons. The booking page adds a reference such as `gcse-higher-online-4` (course, tier, format, lessons) which shows on each payment in Stripe. Payment Links are public URLs, so no secret keys go into the website. If a price or link is removed, the Pay button switches itself off and says so.
 - **Free call calendar (optional):** paste a Cal.com or Calendly link into `freeCallUrl`. Otherwise "Book a free call" opens the contact form.
 
 ## Contact form

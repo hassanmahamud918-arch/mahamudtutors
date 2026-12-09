@@ -162,7 +162,9 @@
 
   function initBooking(root) {
     var levelInputs = root.querySelectorAll('input[name="book-level"]');
+    var tierInputs = root.querySelectorAll('input[name="book-tier"]');
     var formatInputs = root.querySelectorAll('input[name="book-format"]');
+    var tierBox = document.getElementById("tier-choice");
     var qty = root.querySelector("#book-qty");
     var out = {
       title: document.getElementById("sum-title"),
@@ -176,49 +178,56 @@
 
     function checked(list) {
       for (var i = 0; i < list.length; i++) if (list[i].checked) return list[i].value;
-      return list[0].value;
+      return list.length ? list[0].value : "";
     }
 
     function update() {
       var level = checked(levelInputs);
+      var tier = checked(tierInputs) || "higher";
       var format = checked(formatInputs);
       var n = parseInt(qty.value, 10) || 1;
       var price = config.prices && config.prices[level];
       var link = config.paymentLinks && config.paymentLinks[level];
       var hasPrice = typeof price === "number" && price > 0;
+      var isGcse = level === "gcse";
 
-      out.title.textContent = (level === "gcse" ? "GCSE" : "A level") + " Mathematics, one-to-one";
-      out.format.textContent = format === "in-person" ? "In person, West London" : "Online";
-      out.qty.textContent = n + (n === 1 ? " lesson" : " lessons") + " × 1 hour";
+      if (tierBox) tierBox.hidden = !isGcse;
+      out.title.textContent = isGcse ? "GCSE Maths, " + (tier === "foundation" ? "Foundation" : "Higher") : "A level Maths";
+      out.format.textContent = format === "in-person" ? "In person, West London" : "Online, one-to-one";
+      out.qty.textContent = n + " \u00d7 1 hour";
       out.rate.textContent = hasPrice ? formatPrice(price) + " per hour" : "Price to be confirmed";
-      out.total.textContent = hasPrice ? formatPrice(price * n) : "–";
+      out.total.textContent = hasPrice ? formatPrice(price * n) : "TBC";
 
       if (link && hasPrice) {
-        var ref = [level, format, n].join("-");
-        var url = link + (link.indexOf("?") === -1 ? "?" : "&") + "client_reference_id=" + encodeURIComponent(ref);
-        out.pay.href = url;
+        var ref = [level, isGcse ? tier : "na", format, n].join("-");
+        out.pay.href = link + (link.indexOf("?") === -1 ? "?" : "&") + "client_reference_id=" + encodeURIComponent(ref);
         out.pay.removeAttribute("aria-disabled");
         out.pay.removeAttribute("tabindex");
-        out.pay.textContent = "Pay securely with Stripe";
-        out.note.textContent = "You will be taken to Stripe's secure checkout. Please set the number of lessons to " + n + " there before paying.";
+        out.pay.textContent = "Pay with Stripe";
+        out.note.textContent = "You\u2019ll go to Stripe\u2019s secure checkout. Check the number of lessons there before you pay.";
       } else {
         out.pay.removeAttribute("href");
         out.pay.setAttribute("aria-disabled", "true");
         out.pay.setAttribute("tabindex", "-1");
         out.pay.textContent = "Online payment not yet available";
-        out.note.textContent = "Card payment is being set up. For now, book your free call and payment will be arranged with you directly.";
+        out.note.textContent = "Card payment is being set up. Book your free call and payment will be arranged with you directly.";
       }
     }
 
-    [].forEach.call(levelInputs, function (i) { i.addEventListener("change", update); });
-    [].forEach.call(formatInputs, function (i) { i.addEventListener("change", update); });
+    [levelInputs, tierInputs, formatInputs].forEach(function (list) {
+      [].forEach.call(list, function (i) { i.addEventListener("change", update); });
+    });
     qty.addEventListener("change", update);
     out.pay.addEventListener("click", function (e) {
       if (out.pay.getAttribute("aria-disabled") === "true") e.preventDefault();
     });
 
     var params = new URLSearchParams(window.location.search);
-    if (params.get("level") === "alevel") root.querySelector('input[value="alevel"]').checked = true;
+    var want = params.get("level");
+    if (want === "alevel" || want === "gcse") {
+      var el = root.querySelector('input[name="book-level"][value="' + want + '"]');
+      if (el) el.checked = true;
+    }
     update();
   }
 })();

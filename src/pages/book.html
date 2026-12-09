@@ -1,102 +1,99 @@
 <!--
 {
-  "title": "Pricing and Booking | GCSE and A Level Maths Lessons | Math Worked Out",
-  "description": "Prices for one-hour GCSE and A level maths lessons, how to book a free introductory call, and secure card payment through Stripe.",
+  "title": "Prices and Booking | £20 GCSE and A Level Maths Lessons | Math Worked Out",
+  "description": "One-hour GCSE and A level maths lessons for £20. Book a free introductory call, then pay for lessons securely by card through Stripe.",
   "nav": "pricing"
 }
 -->
   <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Pricing and booking</nav>
-        <span class="kicker">Pricing and booking</span>
+    <section class="page-head squared-dark on-dark">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Prices and booking</nav>
         <h1>Book a session</h1>
-        <p class="lede">Every student starts with a free call. Once we have agreed a plan, you can pay for lessons securely by card.</p>
+        <p class="lead">Every lesson is one hour and costs £20, for GCSE or A level. Start with a free call, then pay for lessons here by card.</p>
       </div>
     </section>
 
-    <section class="section" id="booking" aria-label="Booking">
-      <div class="container book-grid">
+    <section class="band" id="booking" aria-label="Booking">
+      <div class="wrap book">
         <div>
-          <div class="book-step" id="free-call">
-            <span class="kicker">Step 1</span>
-            <h2>Book your free introductory call</h2>
-            <p>A short conversation about what the student wants to achieve, where they are now and what it will take to get there. It costs nothing and there is no obligation to book lessons afterwards.</p>
-            <div class="btn-row">
-              <a class="btn btn--primary" href="contact.html?type=call" data-free-call>Book a free call</a>
-            </div>
+          <div class="step" id="free-call">
+            <div class="step-title"><span class="step-num" aria-hidden="true">1</span><h2>Book your free call</h2></div>
+            <p>A short conversation about what the student wants to achieve, where they are now and what it will take to get there. It costs nothing and there&rsquo;s no obligation to book lessons afterwards.</p>
+            <div class="btns"><a class="btn btn--dark" href="contact.html?type=call" data-free-call>Book a free call</a></div>
           </div>
 
-          <div class="book-step" id="pay">
-            <span class="kicker">Step 2</span>
-            <h2>Choose and pay for lessons</h2>
-            <p>After the call, choose the course, where lessons will take place and how many you would like to pay for. The total updates in the summary.</p>
-            <div class="book-options">
-              <fieldset class="choices choices--2">
-                <legend>Course</legend>
-                <label class="choice"><input type="radio" name="book-level" value="gcse" checked><span><strong>GCSE Mathematics</strong><small>Edexcel 1MA1, Foundation or Higher</small></span></label>
-                <label class="choice"><input type="radio" name="book-level" value="alevel"><span><strong>A level Mathematics</strong><small>Edexcel 9MA0</small></span></label>
-              </fieldset>
-              <fieldset class="choices choices--2 mt-6">
-                <legend>Where</legend>
-                <label class="choice"><input type="radio" name="book-format" value="online" checked><span><strong>Online</strong><small>Available anywhere</small></span></label>
-                <label class="choice"><input type="radio" name="book-format" value="in-person"><span><strong>In person</strong><small>West London, subject to availability</small></span></label>
-              </fieldset>
-              <div class="field mt-6">
-                <label for="book-qty">Number of one-hour lessons</label>
-                <select id="book-qty" name="book-qty">
-                  <option value="1">1 lesson</option>
-                  <option value="2">2 lessons</option>
-                  <option value="3">3 lessons</option>
-                  <option value="4">4 lessons</option>
-                  <option value="5">5 lessons</option>
-                  <option value="6">6 lessons</option>
-                  <option value="8">8 lessons</option>
-                  <option value="10">10 lessons</option>
-                </select>
-              </div>
-            </div>
-          </div>
+          <div class="step" id="pay">
+            <div class="step-title"><span class="step-num" aria-hidden="true">2</span><h2>Choose and pay for lessons</h2></div>
+            <p>After the call, choose the course and how many lessons you&rsquo;d like to pay for. The summary shows the total before you go to Stripe.</p>
 
-          <div class="book-step" id="prices">
-            <span class="kicker">Prices</span>
-            <h2>Lesson prices</h2>
-            <div class="table-wrap mt-5">
-              <table class="data-table price-table stack">
-                <caption>All lessons are one hour, one-to-one</caption>
-                <thead><tr><th scope="col">Course</th><th scope="col">Format</th><th scope="col" class="num">Per hour</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">GCSE Mathematics</th><td data-label="Format">In person or online</td><td class="num" data-label="Per hour" data-price="gcse">To be confirmed</td></tr>
-                  <tr><th scope="row">A level Mathematics</th><td data-label="Format">In person or online</td><td class="num" data-label="Per hour" data-price="alevel">To be confirmed</td></tr>
-                  <tr><th scope="row">Introductory call</th><td data-label="Format">Phone or video</td><td class="num" data-label="Per hour">Free</td></tr>
-                </tbody>
-              </table>
+            <fieldset class="choices choices--2">
+              <legend>Course</legend>
+              <label class="choice"><input type="radio" name="book-level" value="gcse" checked><span><strong>GCSE Maths</strong><small>Edexcel 1MA1</small></span></label>
+              <label class="choice"><input type="radio" name="book-level" value="alevel"><span><strong>A level Maths</strong><small>Edexcel 9MA0</small></span></label>
+            </fieldset>
+
+            <fieldset class="choices choices--2" id="tier-choice">
+              <legend>GCSE tier</legend>
+              <label class="choice"><input type="radio" name="book-tier" value="higher" checked><span><strong>Higher</strong><small>Grades 4 to 9</small></span></label>
+              <label class="choice"><input type="radio" name="book-tier" value="foundation"><span><strong>Foundation</strong><small>Grades 1 to 5</small></span></label>
+            </fieldset>
+
+            <fieldset class="choices choices--2">
+              <legend>Where</legend>
+              <label class="choice"><input type="radio" name="book-format" value="online" checked><span><strong>Online</strong><small>Available anywhere</small></span></label>
+              <label class="choice"><input type="radio" name="book-format" value="in-person"><span><strong>In person</strong><small>West London, if available near you</small></span></label>
+            </fieldset>
+
+            <div class="field mt-6">
+              <label for="book-qty">Number of one-hour lessons</label>
+              <select id="book-qty" name="book-qty">
+                <option value="1">1 lesson</option>
+                <option value="2">2 lessons</option>
+                <option value="3">3 lessons</option>
+                <option value="4">4 lessons</option>
+                <option value="5">5 lessons</option>
+                <option value="6">6 lessons</option>
+                <option value="8">8 lessons</option>
+                <option value="10">10 lessons</option>
+              </select>
             </div>
-            <p class="note mt-4">Cancellation and rescheduling terms are set out in the <a href="terms.html#cancellations">terms and conditions</a>.</p>
           </div>
         </div>
 
-        <aside class="panel summary" aria-labelledby="sum-title" aria-live="polite">
-          <span class="kicker">Your booking</span>
-          <h2 id="sum-title">GCSE Mathematics, one-to-one</h2>
-          <p class="meta" id="sum-format">Online</p>
-          <ul class="ticks">
-            <li>One-hour lessons built around the Edexcel specification</li>
-            <li>Explanation, guided practice and exam-style questions</li>
-            <li>Lesson times agreed with you after payment</li>
-          </ul>
-          <dl class="totals">
-            <div><dt>Rate</dt><dd id="sum-rate">Price to be confirmed</dd></div>
-            <div><dt>Lessons</dt><dd id="sum-qty">1 lesson &times; 1 hour</dd></div>
-            <div class="grand"><dt>Total</dt><dd id="sum-total">TBC</dd></div>
-          </dl>
-          <a class="btn btn--ink btn--block" id="pay-button" aria-disabled="true" tabindex="-1">Online payment not yet available</a>
-          <p class="note pay-note" id="pay-note">Card payment is being set up. For now, book your free call and payment will be arranged with you directly.</p>
-          <ul class="assurances">
-            <li>Payments are handled by Stripe. Card details are entered on Stripe&rsquo;s secure page and never reach this website.</li>
-            <li>Questions about payment? Email <a href="mailto:mahamudtutors@gmail.com">mahamudtutors@gmail.com</a>.</li>
-          </ul>
+        <aside class="summary on-dark" aria-labelledby="sum-title">
+          <div class="summary-head">
+            <h2 id="sum-title">GCSE Maths, Higher</h2>
+            <p id="sum-format">Online, one-to-one</p>
+          </div>
+          <div class="summary-body">
+            <dl class="totals" aria-live="polite">
+              <div><dt>Rate</dt><dd id="sum-rate">£20 per hour</dd></div>
+              <div><dt>Lessons</dt><dd id="sum-qty">1 &times; 1 hour</dd></div>
+              <div class="grand"><dt>Total</dt><dd id="sum-total">£20</dd></div>
+            </dl>
+            <a class="btn btn--saffron btn--block" id="pay-button" href="https://buy.stripe.com/28EeVc4cR3MJ4q98owdQQ00" rel="noopener">Pay with Stripe</a>
+            <p class="pay-note" id="pay-note">You&rsquo;ll go to Stripe&rsquo;s secure checkout. Check the number of lessons there before you pay.</p>
+          </div>
+          <div class="summary-foot">
+            <p>Card details are entered on Stripe&rsquo;s page and never reach this website.</p>
+            <p>After paying, I&rsquo;ll email you within one to three days to agree lesson times. Questions? <a href="mailto:mahamudtutors@gmail.com">mahamudtutors@gmail.com</a></p>
+          </div>
         </aside>
+
+        <div class="step book-prices" id="prices">
+          <div class="step-title"><h2>Prices</h2></div>
+          <table class="sheet stack">
+            <caption>All lessons are one hour, one-to-one</caption>
+            <thead><tr><th scope="col">Lesson</th><th scope="col">Where</th><th scope="col" class="num">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">GCSE Maths</th><td data-label="Where">In person or online</td><td class="num" data-label="Price"><span><span data-price="gcse">£20</span> per hour</span></td></tr>
+              <tr><th scope="row">A level Maths</th><td data-label="Where">In person or online</td><td class="num" data-label="Price"><span><span data-price="alevel">£20</span> per hour</span></td></tr>
+              <tr><th scope="row">Introductory call</th><td data-label="Where">Phone or video</td><td class="num" data-label="Price">Free</td></tr>
+            </tbody>
+          </table>
+          <p class="sheet-note">Cancellation and rescheduling rules are in the <a href="terms.html#cancellations">terms and conditions</a>.</p>
+        </div>
       </div>
     </section>
   </main>

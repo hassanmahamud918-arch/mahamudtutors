@@ -20,8 +20,10 @@ OUT = ROOT / "public"
 SITE_URL = "https://mathworkedout.co.uk"
 
 NAV = [
+    ("home", "index.html", "Home"),
     ("gcse", "gcse.html", "GCSE"),
     ("alevel", "a-level.html", "A level"),
+    ("notes", "notes.html", "Notes"),
     ("about", "about.html", "About"),
     ("pricing", "book.html", "Prices"),
     ("contact", "contact.html", "Contact"),

@@ -7,7 +7,7 @@
   <meta name="description" content="One-to-one Edexcel GCSE and A level maths tuition with Mahamud. One-hour lessons for £20, in person in West London or online, starting with a free call.">
   <link rel="canonical" href="https://mathworkedout.co.uk/">
   
-  <meta name="theme-color" content="#0f1b3d">
+  <meta name="theme-color" content="#1f3fd1">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -32,6 +32,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+  <aside class="topbar" aria-label="Announcement"><div class="wrap"><a href="notes.html">My own maths revision notes are coming soon. <span>Find out more</span></a></div></aside>
   <header class="site-header on-dark">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="Math Worked Out, home">
@@ -40,14 +41,16 @@
       </a>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="gcse.html">GCSE</a></li>
           <li><a href="a-level.html">A level</a></li>
+          <li><a href="notes.html">Notes</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="book.html">Prices</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-      <a class="btn btn--saffron header-book" href="book.html">Book<span class="hide-xs"> a session</span></a>
+      <a class="btn btn--coral header-book" href="book.html">Book<span class="hide-xs"> a session</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
@@ -59,10 +62,10 @@
     <section class="hero squared-dark on-dark" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div>
-          <h1 id="hero-title">Maths, worked out.</h1>
+          <h1 id="hero-title">Maths <span class="eq">=</span> worked out.</h1>
           <p class="hero-lede">One-to-one GCSE and A level lessons with Mahamud. Every method explained, every line of working practised, until you can do it yourself in the exam.</p>
           <div class="btns">
-            <a class="btn btn--saffron" href="contact.html?type=call" data-free-call>Book a free call</a>
+            <a class="btn btn--coral" href="contact.html?type=call" data-free-call>Book a free call</a>
             <a class="btn btn--line" href="book.html">See prices</a>
           </div>
           <ul class="hero-facts" aria-label="Key details">
@@ -72,20 +75,13 @@
           </ul>
         </div>
 
-        <figure class="page squared" aria-labelledby="page-caption">
-          <figcaption id="page-caption" class="visually-hidden">An A level question worked through in an exercise book and marked in red pen, earning full marks.</figcaption>
-          <div class="page-q"><strong>Question 6</strong><span>(5 marks)</span></div>
-          <p class="page-task">Find the stationary points of <span class="math"><i>y</i> = <i>x</i><sup>3</sup> &minus; 6<i>x</i><sup>2</sup> + 9<i>x</i> + 2</span> and determine their nature.</p>
-          <ol class="page-lines">
-            <li><span class="math"><span class="frac"><span>d<i>y</i></span><span>d<i>x</i></span></span> = 3<i>x</i><sup>2</sup> &minus; 12<i>x</i> + 9</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
-            <li><span class="math">3(<i>x</i> &minus; 1)(<i>x</i> &minus; 3) = 0</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
-            <li><span class="math">(1, 6) and (3, 2)</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>A1</span></li>
-            <li><span class="math"><span class="frac"><span>d<sup>2</sup><i>y</i></span><span>d<i>x</i><sup>2</sup></span></span> = 6<i>x</i> &minus; 12</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
-          </ol>
-          <div class="page-answer">
-            <span class="math">&there4; (1, 6) is a maximum,<br>&ensp;&ensp;&thinsp;(3, 2) is a minimum</span>
-            <span class="page-score">5/5<small>great working</small></span>
-          </div>
+        <figure class="working" aria-labelledby="working-caption">
+          <figcaption id="working-caption" class="visually-hidden">A quadratic equation solved by hand on squared paper: x squared minus 5x plus 6 equals 0, factorised to (x minus 2)(x minus 3) equals 0, so x equals 2 or x equals 3, ticked.</figcaption>
+          <p class="w-q" aria-hidden="true">Solve <span>x² − 5x + 6 = 0</span></p>
+          <p class="w-line w1" aria-hidden="true">(x − 2)(x − 3) = 0</p>
+          <p class="w-note w2" aria-hidden="true">factorise first</p>
+          <p class="w-line w3" aria-hidden="true"><span class="w-ans">x = 2 or x = 3</span><svg class="w-tick" viewBox="0 0 40 32" aria-hidden="true"><path d="M3 17 L14 28 L37 3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+          <svg class="w-ring w4" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><path d="M30 18 C110 -4 270 2 290 40 C300 78 120 92 40 78 C-2 70 2 30 52 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
         </figure>
       </div>
     </section>
@@ -108,12 +104,12 @@
               <g stroke="#dce6f7" stroke-width="1">
                 <line x1="28" y1="30" x2="470" y2="30"/><line x1="28" y1="100" x2="470" y2="100"/><line x1="28" y1="170" x2="470" y2="170"/>
               </g>
-              <line x1="28" y1="10" x2="28" y2="186" stroke="#0f1b3d" stroke-width="2"/>
-              <line x1="28" y1="186" x2="470" y2="186" stroke="#0f1b3d" stroke-width="2"/>
-              <line x1="110" y1="100" x2="390" y2="30" stroke="#f5b335" stroke-width="5" stroke-linecap="round"/>
-              <circle cx="110" cy="100" r="9" fill="#0f1b3d"/>
-              <circle cx="390" cy="30" r="9" fill="#0f1b3d"/>
-              <g font-family="Archivo, sans-serif" font-size="14" font-weight="700" fill="#0f1b3d">
+              <line x1="28" y1="10" x2="28" y2="186" stroke="#14163a" stroke-width="2"/>
+              <line x1="28" y1="186" x2="470" y2="186" stroke="#14163a" stroke-width="2"/>
+              <line x1="110" y1="100" x2="390" y2="30" stroke="#ff7763" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="110" cy="100" r="9" fill="#14163a"/>
+              <circle cx="390" cy="30" r="9" fill="#14163a"/>
+              <g font-family="Archivo, sans-serif" font-size="14" font-weight="700" fill="#14163a">
                 <text x="110" y="132" text-anchor="middle">Year 12 report</text>
                 <text x="390" y="62" text-anchor="middle">A level, June 2026</text>
               </g>
@@ -151,7 +147,7 @@
               <div><dt>Applied</dt><dd>Statistics (distributions, hypothesis testing) and Mechanics (kinematics, forces, moments)</dd></div>
               <div><dt>Papers</dt><dd>Three, each 2 hours, calculator allowed. Papers 1 and 2 are pure, Paper 3 is applied.</dd></div>
             </dl>
-            <div class="btns"><a class="btn btn--saffron" href="a-level.html">A level Maths in detail</a></div>
+            <div class="btns"><a class="btn btn--coral" href="a-level.html">A level Maths in detail</a></div>
           </article>
         </div>
       </div>
@@ -163,6 +159,21 @@
           <h2 id="scheme-title">Lessons built like a mark scheme</h2>
           <p class="lead">Examiners don&rsquo;t only mark the answer. They give marks for method, accuracy and problem solving, so every lesson works on all of them.</p>
           <p>Early lessons find exactly where marks are being lost. Often it is an earlier step, such as factorising or rearranging, and fixing that step fixes everything after it.</p>
+          <figure class="page squared mt-6" aria-labelledby="page-caption">
+          <figcaption id="page-caption" class="visually-hidden">An A level question worked through in an exercise book and marked in red pen, earning full marks.</figcaption>
+          <div class="page-q"><strong>Question 6</strong><span>(5 marks)</span></div>
+          <p class="page-task">Find the stationary points of <span class="math"><i>y</i> = <i>x</i><sup>3</sup> &minus; 6<i>x</i><sup>2</sup> + 9<i>x</i> + 2</span> and determine their nature.</p>
+          <ol class="page-lines">
+            <li><span class="math"><span class="frac"><span>d<i>y</i></span><span>d<i>x</i></span></span> = 3<i>x</i><sup>2</sup> &minus; 12<i>x</i> + 9</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
+            <li><span class="math">3(<i>x</i> &minus; 1)(<i>x</i> &minus; 3) = 0</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
+            <li><span class="math">(1, 6) and (3, 2)</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>A1</span></li>
+            <li><span class="math"><span class="frac"><span>d<sup>2</sup><i>y</i></span><span>d<i>x</i><sup>2</sup></span></span> = 6<i>x</i> &minus; 12</span><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>M1</span></li>
+          </ol>
+          <div class="page-answer">
+            <span class="math">&there4; (1, 6) is a maximum,<br>&ensp;&ensp;&thinsp;(3, 2) is a minimum</span>
+            <span class="page-score">5/5<small>great working</small></span>
+          </div>
+        </figure>
         </div>
         <table class="scheme">
           <caption>Edexcel mark schemes use M for method, A for accuracy, B for marks given independently of method and P for process in problem-solving questions.</caption>
@@ -194,12 +205,12 @@
       <div class="wrap">
         <div class="head">
           <h2 id="results-title">The paperwork behind the story</h2>
-          <p>Both documents are shown as issued, with my personal details blurred. Select either one to see it full size.</p>
+          <p>Both documents are shown as issued, with my personal details and other subject grades blurred. Select either one to see it full size.</p>
         </div>
         <div class="docs">
           <figure class="doc">
             <a href="assets/img/year-12-report.webp" aria-label="Open the Year 12 monitoring report at full size">
-              <img src="assets/img/year-12-report.webp" width="1045" height="670" loading="lazy" decoding="async" alt="Year 12 monitoring report showing a likely end of Year 12 grade of B3 in Maths. School, name and teacher names are blurred.">
+              <img src="assets/img/year-12-report.webp" width="1045" height="670" loading="lazy" decoding="async" alt="Year 12 monitoring report showing a likely end of Year 12 grade of B3 in Maths. School, name and teacher names, and the other subject grades, are blurred.">
             </a>
             <figcaption><strong>Year 12: B</strong>School monitoring report, Maths at B3.</figcaption>
           </figure>
@@ -267,7 +278,7 @@
       </div>
     </section>
 
-    <section class="band band--saffron" aria-labelledby="closing-title">
+    <section class="band band--coral" aria-labelledby="closing-title">
       <div class="wrap closing">
         <div>
           <h2 id="closing-title">Let&rsquo;s work it out together.</h2>
@@ -289,13 +300,13 @@
           <span class="brand-name">Math Worked <span>Out</span></span>
         </a>
         <p class="footer-note">One-to-one GCSE and A level maths with Mahamud, in West London and online.</p>
-        <p class="footer-note"><span class="therefore" aria-hidden="true">&there4;</span> The three dots in the logo mean &ldquo;therefore&rdquo;: the symbol you write just before the final answer.</p>
       </div>
       <nav class="footer-col" aria-labelledby="f-tuition">
         <h2 id="f-tuition">Tuition</h2>
         <ul>
           <li><a href="gcse.html">GCSE Maths</a></li>
           <li><a href="a-level.html">A level Maths</a></li>
+          <li><a href="notes.html">Revision notes</a></li>
           <li><a href="book.html">Prices and booking</a></li>
           <li><a href="index.html#faq">Questions</a></li>
         </ul>

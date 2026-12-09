@@ -6,9 +6,9 @@ Last checked: 9 December 2026.
 
 | # | Item | Status | Notes |
 |---|------|--------|-------|
-| 1 | All pages built: Home, GCSE, A level, About, Prices and booking, Contact, Privacy, Terms, Thanks, 404 | COMPLETE | Redesigned 9 December 2026 in midnight blue and saffron with the new ∴ logo. Generated from shared partials by `build.py`. |
+| 1 | All pages built: Home, GCSE, A level, Revision notes, About, Prices and booking, Contact, Privacy, Terms, Thanks, 404 | COMPLETE | Rebuilt 9 December 2026 in cobalt and coral with the equals-sign logo. Generated from shared partials by `build.py`. |
 | 2 | Mobile, tablet, laptop and desktop layouts | COMPLETE | Every page checked at mobile, tablet, laptop and desktop widths. No horizontal overflow. |
-| 3 | Working navigation and internal links | COMPLETE | 126 links checked, including anchors. None broken. |
+| 3 | Working navigation and internal links | COMPLETE | 150 links checked, including anchors. None broken. |
 | 4 | No console errors or broken assets | COMPLETE | No errors, warnings or failed requests on any page. |
 | 5 | Accessibility basics | COMPLETE | axe-core WCAG 2 A/AA scan: no violations. Labels, focus states, skip link, heading order and alt text in place. |
 | 6 | SEO metadata | COMPLETE | Unique titles and descriptions, canonical URLs, Open Graph image, sitemap.xml, robots.txt, structured data. |
@@ -23,6 +23,8 @@ Last checked: 9 December 2026.
 | 15 | Privacy policy completed | BLOCKED | 11 highlighted items to confirm (address, ICO number, retention periods, providers). |
 | 16 | Terms and conditions completed | BLOCKED | 13 highlighted items to approve (payment timing, cancellation notice, refunds, in-person arrangements). |
 | 17 | No builder or AI branding | COMPLETE | None present. |
+| 19 | Revision notes | BLOCKED | Page and email sign-up are live, with placeholders. Needs: which notes exist, topics, prices, a free sample PDF, and a shop to deliver files (Payhip or Gumroad suggested). The privacy policy should also mention the notes email list. |
+| 20 | Loading speed | COMPLETE | Lighthouse in Chrome (mobile): 100 for performance, accessibility, best practices and SEO on every main page. |
 | 18 | Final QA on the live domain | INCOMPLETE | Repeat checks 2 to 7 and a real test payment once hosting, domain and Stripe are live. |
 
 Recommended but optional: an Enhanced DBS check (parents often ask about this for under-18 tuition), and a free-call booking link (Cal.com or Calendly) in `config.js`.

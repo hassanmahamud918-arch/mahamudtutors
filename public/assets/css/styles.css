@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Math Worked Out
+   Maths Worked Out
    Concept: maths worked out on squared paper. Cobalt blue grid, coral pen,
    an equals sign for the logo (the moment a problem is solved).
    Type: Archivo (expanded, heavy) for display and reading, STIX Two for
@@ -612,3 +612,4 @@ a:hover { color: var(--navy); }
 .pack--applied { border-top: 10px solid var(--navy); }
 .note-steps li > span:last-child { grid-column: 2; }
 .form-card form > .btn { margin-top: var(--sp-5); }
+@media (max-width: 24.5em) { .brand-name { font-size: 0.9375rem; } .brand { gap: 0.5rem; } .header-inner { gap: 0.6rem; } .header-book { padding-inline: 0.85rem; } }

@@ -1,4 +1,4 @@
-# Math Worked Out
+# Maths Worked Out
 
 Website for Mahamud's GCSE and A level maths tuition (mathsworkedout.co.uk).
 

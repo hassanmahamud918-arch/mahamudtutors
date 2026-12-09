@@ -164,6 +164,8 @@
     var levelInputs = root.querySelectorAll('input[name="book-level"]');
     var tierInputs = root.querySelectorAll('input[name="book-tier"]');
     var formatInputs = root.querySelectorAll('input[name="book-format"]');
+    var dayInputs = root.querySelectorAll('input[name="book-day"]');
+    var timeInputs = root.querySelectorAll('input[name="book-time"]');
     var tierBox = document.getElementById("tier-choice");
     var qty = root.querySelector("#book-qty");
     var out = {
@@ -172,6 +174,7 @@
       rate: document.getElementById("sum-rate"),
       qty: document.getElementById("sum-qty"),
       total: document.getElementById("sum-total"),
+      when: document.getElementById("sum-when"),
       pay: document.getElementById("pay-button"),
       note: document.getElementById("pay-note")
     };
@@ -181,7 +184,15 @@
       return list.length ? list[0].value : "";
     }
 
+    function picked(list) {
+      var out = [];
+      for (var i = 0; i < list.length; i++) if (list[i].checked) out.push(list[i]);
+      return out;
+    }
+    function labels(list) { return list.map(function (i) { return i.nextElementSibling.textContent; }); }
+
     function update() {
+      var days = picked(dayInputs), times = picked(timeInputs);
       var level = checked(levelInputs);
       var tier = checked(tierInputs) || "higher";
       var format = checked(formatInputs);
@@ -197,9 +208,18 @@
       out.qty.textContent = n + " \u00d7 1 hour";
       out.rate.textContent = hasPrice ? formatPrice(price) + " per hour" : "Price to be confirmed";
       out.total.textContent = hasPrice ? formatPrice(price * n) : "TBC";
+      if (out.when) {
+        var w = labels(days).join(", ");
+        var t = labels(times).join(", ").toLowerCase();
+        out.when.textContent = w || t ? (w || "Any day") + (t ? ", " + t : "") : "Not chosen yet";
+      }
 
       if (link && hasPrice) {
         var ref = [level, isGcse ? tier : "na", format, n].join("-");
+        var dv = days.map(function (i) { return i.value; }).join("-");
+        var tv = times.map(function (i) { return i.value; }).join("-");
+        if (dv) ref += "_" + dv;
+        if (tv) ref += "_" + tv;
         out.pay.href = link + (link.indexOf("?") === -1 ? "?" : "&") + "client_reference_id=" + encodeURIComponent(ref);
         out.pay.removeAttribute("aria-disabled");
         out.pay.removeAttribute("tabindex");
@@ -214,7 +234,7 @@
       }
     }
 
-    [levelInputs, tierInputs, formatInputs].forEach(function (list) {
+    [levelInputs, tierInputs, formatInputs, dayInputs, timeInputs].forEach(function (list) {
       [].forEach.call(list, function (i) { i.addEventListener("change", update); });
     });
     qty.addEventListener("change", update);

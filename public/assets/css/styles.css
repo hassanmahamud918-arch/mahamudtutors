@@ -613,3 +613,14 @@ a:hover { color: var(--navy); }
 .note-steps li > span:last-child { grid-column: 2; }
 .form-card form > .btn { margin-top: var(--sp-5); }
 @media (max-width: 24.5em) { .brand-name { font-size: 0.9375rem; } .brand { gap: 0.5rem; } .header-inner { gap: 0.6rem; } .header-book { padding-inline: 0.85rem; } }
+.days { border: 0; padding: 0; margin: var(--sp-6) 0 0; min-width: 0; }
+.days legend { padding: 0; margin-bottom: var(--sp-2); font-weight: 700; color: var(--navy); }
+.days .hint { margin: 0 0 var(--sp-3); }
+.day-row { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.day-row + .day-row { margin-top: var(--sp-2); }
+.day { position: relative; cursor: pointer; }
+.day input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.day span { display: inline-flex; align-items: center; justify-content: center; min-width: 3.25rem; min-height: 2.75rem; padding: 0 0.8rem; border: 2px solid var(--line); border-radius: 10px; background: var(--paper); font-weight: 700; color: var(--navy); }
+.day--wide span { min-width: 6.5rem; }
+.day input:checked + span { border-color: var(--navy); background: var(--coral-soft); box-shadow: inset 0 0 0 1px var(--navy); }
+.day input:focus-visible + span { outline: 3px solid var(--coral-deep); outline-offset: 2px; }

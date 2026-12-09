@@ -94,7 +94,14 @@
             <fieldset class="choices choices--2">
               <legend>Where</legend>
               <label class="choice"><input type="radio" name="book-format" value="online" checked><span><strong>Online</strong><small>Available anywhere</small></span></label>
-              <label class="choice"><input type="radio" name="book-format" value="in-person"><span><strong>In person</strong><small>West London, if available near you</small></span></label>
+              <label class="choice"><input type="radio" name="book-format" value="in-person"><span><strong>In person</strong><small>A public library in West London, if available near you</small></span></label>
+            </fieldset>
+
+            <fieldset class="days" aria-describedby="days-hint">
+              <legend>When suits you?</legend>
+              <p class="hint" id="days-hint">Pick any days and times that work. For a first lesson, I&rsquo;ll check my timetable and confirm a time by email within one to two days.</p>
+              <div class="day-row"><label class="day"><input type="checkbox" name="book-day" value="mon"><span>Mon</span></label><label class="day"><input type="checkbox" name="book-day" value="tue"><span>Tue</span></label><label class="day"><input type="checkbox" name="book-day" value="wed"><span>Wed</span></label><label class="day"><input type="checkbox" name="book-day" value="thu"><span>Thu</span></label><label class="day"><input type="checkbox" name="book-day" value="fri"><span>Fri</span></label><label class="day"><input type="checkbox" name="book-day" value="sat"><span>Sat</span></label><label class="day"><input type="checkbox" name="book-day" value="sun"><span>Sun</span></label></div>
+              <div class="day-row"><label class="day day--wide"><input type="checkbox" name="book-time" value="am"><span>Morning</span></label><label class="day day--wide"><input type="checkbox" name="book-time" value="pm"><span>Afternoon</span></label><label class="day day--wide"><input type="checkbox" name="book-time" value="eve"><span>Evening</span></label></div>
             </fieldset>
 
             <div class="field mt-6">
@@ -122,6 +129,7 @@
             <dl class="totals" aria-live="polite">
               <div><dt>Rate</dt><dd id="sum-rate">£20 per hour</dd></div>
               <div><dt>Lessons</dt><dd id="sum-qty">1 &times; 1 hour</dd></div>
+              <div><dt>When</dt><dd id="sum-when">Not chosen yet</dd></div>
               <div class="grand"><dt>Total</dt><dd id="sum-total">£20</dd></div>
             </dl>
             <a class="btn btn--coral btn--block" id="pay-button" href="https://buy.stripe.com/28EeVc4cR3MJ4q98owdQQ00" rel="noopener">Pay with Stripe</a>

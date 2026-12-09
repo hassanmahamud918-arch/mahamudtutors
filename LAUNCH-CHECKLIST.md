@@ -20,11 +20,12 @@ Last checked: 9 December 2026.
 | 12 | Contact form delivering to email | BLOCKED | Needs the site deployed on Netlify and form notifications set to mahamudtutors@gmail.com. Then send a test enquiry. Tested locally: validation, error message and success message all work. |
 | 13 | Hosting | BLOCKED | Needs a Netlify account connected to the GitHub repo. |
 | 14 | Custom domain mathsworkedout.co.uk | BLOCKED | Needs DNS set at the domain registrar. Not connected yet. |
-| 15 | Privacy policy completed | BLOCKED | 11 highlighted items to confirm (address, ICO number, retention periods, providers). |
-| 16 | Terms and conditions completed | BLOCKED | 13 highlighted items to approve (payment timing, cancellation notice, refunds, in-person arrangements). |
+| 15 | Privacy policy completed | COMPLETE | Filled in 9 December 2026 from Mahamud's answers, including the notes email list. |
+| 16 | Terms and conditions completed | COMPLETE | Filled in 9 December 2026: Google Meet, library lessons, 48/24 hour cancellation, lateness rules, 6-week block validity. |
 | 17 | No builder or AI branding | COMPLETE | None present. |
 | 19 | Revision notes | BLOCKED | Page and email sign-up are live, with placeholders. Needs: which notes exist, topics, prices, a free sample PDF, and a shop to deliver files (Payhip or Gumroad suggested). The privacy policy should also mention the notes email list. |
 | 20 | Loading speed | COMPLETE | Lighthouse in Chrome (mobile): 100 for performance, accessibility, best practices and SEO on every main page. |
+| 21 | ICO data protection fee | BLOCKED | Not yet paid. Check ico.org.uk and pay if required, then add the registration number to the privacy policy. |
 | 18 | Final QA on the live domain | INCOMPLETE | Repeat checks 2 to 7 and a real test payment once hosting, domain and Stripe are live. |
 
 Recommended but optional: an Enhanced DBS check (parents often ask about this for under-18 tuition), and a free-call booking link (Cal.com or Calendly) in `config.js`.

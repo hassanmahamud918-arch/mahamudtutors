@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mathworkedout.co.uk/sitemap.xml
+Sitemap: https://mathsworkedout.co.uk/sitemap.xml

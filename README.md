@@ -1,6 +1,6 @@
 # Math Worked Out
 
-Website for Mahamud's GCSE and A level maths tuition (mathworkedout.co.uk).
+Website for Mahamud's GCSE and A level maths tuition (mathsworkedout.co.uk).
 
 Plain HTML, one stylesheet and two small JavaScript files. Fonts are self-hosted (Archivo, STIX Two Text and Caveat, all under the SIL Open Font License). No framework, no npm packages, nothing to install.
 
@@ -34,7 +34,7 @@ The form uses Netlify Forms. When the site is deployed on Netlify, submissions a
 ## Deploying on Netlify
 
 1. Sign in to Netlify with GitHub and import this repository. `netlify.toml` already sets the publish folder to `public`.
-2. Add the custom domain mathworkedout.co.uk under Domain management and follow Netlify's DNS steps at your domain registrar. HTTPS is issued automatically.
+2. Add the custom domain mathsworkedout.co.uk under Domain management and follow Netlify's DNS steps at your domain registrar. HTTPS is issued automatically.
 3. Submit a test enquiry and check that it arrives.
 
 ## Placeholders

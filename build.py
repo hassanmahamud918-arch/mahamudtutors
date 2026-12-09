@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 OUT = ROOT / "public"
-SITE_URL = "https://mathworkedout.co.uk"
+SITE_URL = "https://mathsworkedout.co.uk"
 
 NAV = [
     ("home", "index.html", "Home"),

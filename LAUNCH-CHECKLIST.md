@@ -19,7 +19,7 @@ Last checked: 9 December 2026.
 | 11 | Stripe payments | INCOMPLETE | Both Payment Links are live in `config.js` and the booking page sends people to the right one (tested). Still to do: confirm "Let customers adjust quantity" is on for both links, and make one real payment after launch, then refund it. |
 | 12 | Contact form delivering to email | BLOCKED | Needs the site deployed on Netlify and form notifications set to mahamudtutors@gmail.com. Then send a test enquiry. Tested locally: validation, error message and success message all work. |
 | 13 | Hosting | BLOCKED | Needs a Netlify account connected to the GitHub repo. |
-| 14 | Custom domain mathworkedout.co.uk | BLOCKED | Needs DNS set at the domain registrar. Not connected yet. |
+| 14 | Custom domain mathsworkedout.co.uk | BLOCKED | Needs DNS set at the domain registrar. Not connected yet. |
 | 15 | Privacy policy completed | BLOCKED | 11 highlighted items to confirm (address, ICO number, retention periods, providers). |
 | 16 | Terms and conditions completed | BLOCKED | 13 highlighted items to approve (payment timing, cancellation notice, refunds, in-person arrangements). |
 | 17 | No builder or AI branding | COMPLETE | None present. |
